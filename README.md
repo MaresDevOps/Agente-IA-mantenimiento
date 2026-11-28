@@ -1,5 +1,7 @@
 # Centinela · Agente de IA para mantenimiento de flota
 
+> Proyecto desarrollado en el **Hackatón Bécalos**.
+
 Interfaz web de chat para reportar el estado de las unidades de una flota de transporte. Los mensajes se envían a un flujo de **n8n**, donde un agente de IA los analiza y responde. La pantalla muestra el estado de la unidad (por ejemplo, OPERATIVO) y un puntaje.
 
 ## Cómo funciona
